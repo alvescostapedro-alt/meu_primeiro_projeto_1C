@@ -1,0 +1,19 @@
+body{
+    background-color: #000000;
+}
+h1{
+    font-size: 60px;
+    color: #00BFFF;
+    text-align: center;
+    border: 5px dotted rgb(179, 255, 0);
+}
+p{
+    font-size: 20px;
+    color:rgb(255, 0, 0);
+    text-align: center;
+
+}
+ling{
+  width: 10%;
+  margin-left: 850px;
+}
